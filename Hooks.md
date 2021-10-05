@@ -1,6 +1,3 @@
-# Welcome to the E-Commerce-PF10 wiki!
-
-
 ## useLocalStorage
 Hook creado para mantener estado de los input en dicha app utilizando windows.localstorage.
 **Implementacion: **
